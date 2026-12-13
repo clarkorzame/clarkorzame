@@ -1,8 +1,8 @@
-##   Hi, I'm Clark! 👋
+##   Hi, I'm Clark! 👋 & I'm an aspiring Data Engineer!
 
 
-- 🌱 I’m currently learning Aritificial Intelligence & Machine Learning
-- 🎓 Studied Computer Science at National University - Dasmarinas
+- 🌱 I’m currently enhancing my skills regarding data and the digital space
+- 🎓 Studied Computer Science at National University - Dasmarinas & Graduated last August 2026!
 - ⚡ Fun fact: I love dogs!
 
 
